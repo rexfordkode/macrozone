@@ -1,56 +1,57 @@
-# Welcome to your Expo app 👋
+# Macrozone
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Macrozone is a lightweight mobile app for tracking meals and macronutrients (protein, carbs, fat). It helps you add meals, view recent entries, and see a quick nutritional summary.
 
-## Get started
+## Features
 
-1. Install dependencies
+- Add meals with macronutrient values
+- View recent meals and summaries
+- Share meal entries
+- Local storage of meals
+- Optional reminders/notifications
 
-   ```bash
-   npm install
-   ```
+## Tech stack
 
-2. Start the app
+- Expo (React Native) + TypeScript
+- File-based routing (app folder)
+- EAS for build configuration
 
-   ```bash
-   npx expo start
-   ```
+## Quick start
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+Prerequisites: Node.js and a working Expo CLI environment.
 
 ```bash
-npm run reset-project
+npm install
+npx expo start
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+- To run on Android emulator: `npx expo run:android`
+- To run on iOS simulator: `npx expo run:ios`
+- To build with EAS: `eas build --platform <android|ios>` (requires EAS setup)
 
-### Other setup steps
+## Project structure (key paths)
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+- `src/app/` — routing and screens
+- `src/components/` — reusable UI components
+- `src/storage/` — local persistence (meals)
+- `src/styles/` — theme and global styles
+- `src/utils/` — helpers (notifications, summary)
 
-## Learn more
+Start editing the app in `src/app/` to modify routes and screens.
 
-To learn more about developing your project with Expo, look at the following resources:
+## Development notes
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+- This project uses TypeScript; build artifacts like `*.tsbuildinfo` are ignored by `.gitignore`.
+- I updated `.gitignore` to exclude editor folders, build artifacts, and native build outputs.
 
-## Join the community
+## Contributing
 
-Join our community of developers creating universal apps.
+If you'd like to contribute, open a branch, make small focused changes, and open a pull request. Keep commits atomic and include a short, descriptive message.
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## License
+
+This repository does not include a license file. Add one (for example MIT) if you plan to open-source the project.
+
+---
+
+See `src/app` and `src/components` to get started. The README was updated to reflect Macrozone's purpose.
